@@ -40,7 +40,7 @@ This portfolio contains independent analytical projects exploring the applicatio
 
 ## Selected Projects
 
-### [Beyond Income: Financial Literacy and Financial Well-Being](https://github.com/ebaharesen/financial-literacy-and-wellbeing)
+### [Financial Literacy and Financial Well-Being](https://github.com/ebaharesen/financial-literacy-and-wellbeing)
 
 An independent behavioural finance project investigating
 the relationship between financial knowledge and financial
