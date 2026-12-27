@@ -14,3 +14,26 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# About Me
+
+I am a Neuroscience BSc student interested in the intersection of behavioural science, finance and commercial strategy.
+
+## Areas of Interest
+
+- Behavioural finance and economics
+- Financial and credit analysis
+- Consumer insights and marketing analytics
+- Pharmaceutical commercial strategy
+- Data-driven decision-making
+
+## Technical Skills
+
+- Python
+- Microsoft Excel
+- Statistical analysis
+- Data visualisation
+- Scientific and commercial research
+
+## Selected Projects
+
+This portfolio contains independent analytical projects exploring the application of scientific research and quantitative methods to commercial problems.
