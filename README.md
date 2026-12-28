@@ -59,3 +59,14 @@ Neuroeconomics, Data Analytics
 
 [Full Project](https://github.com/ebaharesen/financial-literacy-and-wellbeing) |
 [Executive Summary](https://github.com/ebaharesen/financial-literacy-and-wellbeing/blob/main/financial_wellbeing_key_findings.pdf)
+
+### Alzheimer's Therapeutics Market Strategy
+
+Independent pharmaceutical commercial strategy research
+combining neuroscience, health economics, competitive
+intelligence and quantitative market modelling.
+
+**Skills:** Excel, market sizing, scenario forecasting,
+sensitivity analysis, pharmaceutical strategy and data visualisation.
+
+[View Project](https://github.com/ebaharesen/alzheimers-therapeutics-market-strategy)
